@@ -1,28 +1,95 @@
 {
-  "updated": "20:50 · 24/12",
-  "now": {"block": "Chuẩn bị vào Câu 1", "next": "Khoảng tin cậy cho kỳ vọng"},
-  "levels": {},
-  "plan": [
-    {"date": "2026-12-24", "label": "Thứ Năm 24/12", "items": [
-      {"s": "21:00", "e": "23:15", "t": "Câu 1 · Khoảng tin cậy, cỡ mẫu"}
-    ]},
-    {"date": "2026-12-25", "label": "Thứ Sáu 25/12", "items": [
-      {"s": "08:30", "e": "10:30", "t": "Câu 1 · Kiểm định một mẫu, hai mẫu"},
-      {"s": "10:45", "e": "12:00", "t": "Câu 1 · Chuẩn hoá z, xác suất, Bayes"},
-      {"s": "14:00", "e": "16:00", "t": "Câu 2 · Ngoại lai, chuẩn hoá, làm sạch"},
-      {"s": "16:15", "e": "17:45", "t": "Câu 2 · PCA"},
-      {"s": "20:00", "e": "22:00", "t": "Câu 4 · Độ đo, ma trận nhầm lẫn, văn bản"}
-    ]},
-    {"date": "2026-12-26", "label": "Thứ Bảy 26/12", "items": [
-      {"s": "08:30", "e": "10:30", "t": "Câu 5 · Lọc cộng tác"},
-      {"s": "10:45", "e": "11:45", "t": "Câu 3 · Matplotlib, Seaborn"},
-      {"s": "14:00", "e": "15:30", "t": "Lý thuyết tiếng Anh, SQL"},
-      {"s": "16:00", "e": "17:30", "t": "Thi thử đề 2026–2027 số 1"},
-      {"s": "20:00", "e": "21:30", "t": "Thi thử đề số 2, chữa lỗi"}
-    ]},
-    {"date": "2026-12-27", "label": "Chủ nhật 27/12", "items": [
-      {"s": "08:00", "e": "10:00", "t": "Lướt bảng công thức"},
-      {"s": "13:30", "e": "15:00", "t": "Thi"}
-    ]}
-  ]
+    "updated":  "20:54 · 24/12",
+    "now":  {
+                "block":  "Nghỉ tối nay, bắt đầu 08:30 thứ Sáu",
+                "next":  "Câu 1 · Khoảng tin cậy"
+            },
+    "levels":  {
+
+               },
+    "plan":  [
+                 {
+                     "date":  "2026-12-25",
+                     "label":  "Thứ Sáu 25/12",
+                     "items":  [
+                                   {
+                                       "t":  "Câu 1 · Khoảng tin cậy, cỡ mẫu",
+                                       "e":  "10:00",
+                                       "s":  "08:30"
+                                   },
+                                   {
+                                       "t":  "Câu 1 · Kiểm định một mẫu, hai mẫu",
+                                       "e":  "12:00",
+                                       "s":  "10:15"
+                                   },
+                                   {
+                                       "t":  "Câu 1 · Chuẩn hoá z, xác suất, Bayes",
+                                       "e":  "14:45",
+                                       "s":  "14:00"
+                                   },
+                                   {
+                                       "t":  "Câu 2 · Ngoại lai, chuẩn hoá, làm sạch",
+                                       "e":  "16:45",
+                                       "s":  "15:00"
+                                   },
+                                   {
+                                       "t":  "Câu 2 · PCA",
+                                       "e":  "18:15",
+                                       "s":  "17:00"
+                                   },
+                                   {
+                                       "t":  "Câu 4 · Độ đo, ma trận nhầm lẫn, văn bản",
+                                       "e":  "22:00",
+                                       "s":  "20:00"
+                                   }
+                               ]
+                 },
+                 {
+                     "date":  "2026-12-26",
+                     "label":  "Thứ Bảy 26/12",
+                     "items":  [
+                                   {
+                                       "s":  "08:30",
+                                       "e":  "10:30",
+                                       "t":  "Câu 5 · Lọc cộng tác"
+                                   },
+                                   {
+                                       "s":  "10:45",
+                                       "e":  "11:45",
+                                       "t":  "Câu 3 · Matplotlib, Seaborn"
+                                   },
+                                   {
+                                       "s":  "14:00",
+                                       "e":  "15:30",
+                                       "t":  "Lý thuyết tiếng Anh, SQL"
+                                   },
+                                   {
+                                       "s":  "16:00",
+                                       "e":  "17:30",
+                                       "t":  "Thi thử đề 2026–2027 số 1"
+                                   },
+                                   {
+                                       "s":  "20:00",
+                                       "e":  "21:30",
+                                       "t":  "Thi thử đề số 2, chữa lỗi"
+                                   }
+                               ]
+                 },
+                 {
+                     "date":  "2026-12-27",
+                     "label":  "Chủ nhật 27/12",
+                     "items":  [
+                                   {
+                                       "s":  "08:00",
+                                       "e":  "10:00",
+                                       "t":  "Lướt bảng công thức"
+                                   },
+                                   {
+                                       "s":  "13:30",
+                                       "e":  "15:00",
+                                       "t":  "Thi"
+                                   }
+                               ]
+                 }
+             ]
 }
