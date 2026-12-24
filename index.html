@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khoa học dữ liệu</title>
+<meta name="claude:search" content="Trang theo dõi tiến độ ôn thi môn Khoa học dữ liệu. Mỗi câu trong đề là một toà nhà trong khu phố đêm mưa, mỗi tầng là một dạng bài, ô cửa sáng dần khi dạng đó được nắm vững. Có đếm ngược đến giờ thi và lịch ôn theo từng khối. Phong cách lofi, đèn neon, mưa đêm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0a22;--ink:#ece9ff;--mute:#a19bd0;--warm:#ffb75e;--dim:#22265a;--line:#231f4f}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}
+.hero{position:relative;height:clamp(460px,74vh,740px);overflow:hidden;background:linear-gradient(180deg,#070820 0%,#141142 45%,#33154f 78%,#4a1a55 100%)}
+#city{position:absolute;inset:0;width:100%;height:100%;display:block}
+#city a{cursor:pointer}
+#city a:focus-visible rect.body{stroke:#fff;stroke-width:2}
+.rain{position:absolute;inset:-20% -10%;pointer-events:none;transform:rotate(9deg);overflow:hidden}
+.rain i{position:absolute;top:-120px;width:1px;background:linear-gradient(rgba(200,212,255,0),rgba(200,212,255,.55));animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(140vh)}}
+.head{position:absolute;top:0;left:0;right:0;padding:clamp(20px,4vw,44px) max(5vw,16px)}
+h1{font:400 clamp(34px,5.4vw,52px)/1.15 Pacifico,"Be Vietnam Pro",cursive;color:#ff6fb7;text-shadow:0 0 6px rgba(255,111,183,.9),0 0 26px rgba(255,60,160,.55)}
+.count{margin-top:10px;font-weight:700;font-size:clamp(24px,3.6vw,34px);line-height:1.1;color:#fff}
+.sub{margin-top:6px;color:#cfc9f5;max-width:46ch}
+.sub b{color:var(--warm);font-weight:700}
+.now{display:flex;gap:14px;align-items:center;padding:16px max(5vw,16px);background:#100e2c;border-bottom:1px solid var(--line)}
+.now[hidden]{display:none}
+.now .dot{flex:none;width:10px;height:10px;border-radius:50%;background:#3fe6ff;box-shadow:0 0 10px #3fe6ff}
+.now b{font-weight:700}
+.now span{color:var(--mute);margin-left:10px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:36px 44px;max-width:1240px;margin:0 auto}
+.g h2{font-size:20px;line-height:1.2;color:var(--n);text-shadow:0 0 14px color-mix(in srgb,var(--n) 45%,transparent)}
+.g .en{color:var(--mute);font-size:14px;margin:2px 0 10px}
+.g ul{list-style:none;padding:0}
+.g li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.g li small{display:block;color:var(--mute);font-size:13px;line-height:1.35}
+.w{display:flex;gap:4px}
+.w b{width:12px;height:16px;border-radius:2px;background:var(--dim)}
+.w[data-v="1"] b:nth-child(1),.w[data-v="2"] b:nth-child(-n+2),.w[data-v="3"] b{background:var(--warm);box-shadow:0 0 8px rgba(255,170,80,.55)}
+.plan{background:#0e0c28}
+.plan>h2,.plan>#plan{max-width:1240px;margin-inline:auto}
+.plan>h2{font-size:24px;margin-bottom:18px}
+#plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px 36px}
+.day h3{font-size:16px;color:#3fe6ff;margin-bottom:8px}
+.day ol{list-style:none;padding:0}
+.day li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line);color:var(--mute)}
+.day li time{font-variant-numeric:tabular-nums}
+.day li.done{color:#6f6a9c;text-decoration:line-through;text-decoration-color:#4a4580}
+.day li.cur{color:#fff}
+.day li.cur time{color:#3fe6ff}
+.day li.next span{color:var(--ink)}
+.mute{color:var(--mute)}
+footer{color:#6f6a9c;font-size:14px;padding-top:0}
+@media (prefers-reduced-motion:reduce){.rain{display:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg id="city" role="img" aria-label="Khu phố đêm: mỗi toà nhà là một câu trong đề, mỗi tầng là một dạng bài"></svg>
+  <div class="rain" id="rain" aria-hidden="true"></div>
+  <div class="head">
+    <h1>Khoa học dữ liệu</h1>
+    <p class="count" id="cd">&nbsp;</p>
+    <p class="sub">đến giờ thi, 13:30 Chủ nhật 27/12 · <b id="lit">0</b>/<span id="tot">0</span> ô cửa đã sáng</p>
+  </div>
+</header>
+<div class="now" id="now" hidden><span class="dot"></span><p><b id="block"></b><span id="next"></span></p></div>
+<main>
+  <section class="band"><div class="groups" id="groups"></div></section>
+  <section class="band plan"><h2>Lịch ôn</h2><div id="plan"><p class="mute">Chưa chốt lịch.</p></div></section>
+</main>
+<footer class="band" id="upd"></footer>
+<script>
+{
+const S=[
+ {id:'cau-1',n:'Câu 1',s:'1',t:'Thống kê',en:'Statistics',c:'#ff4fa8',k:[
+  ['ci-mean','Khoảng tin cậy cho kỳ vọng','Confidence interval for the mean'],
+  ['ci-prop','Khoảng tin cậy tỉ lệ, cỡ mẫu tối thiểu','CI for a proportion · sample size'],
+  ['test-1','Kiểm định một mẫu (z, t)','One-sample hypothesis test'],
+  ['test-2','Kiểm định hai mẫu','Two-sample test'],
+  ['normal','Phân phối chuẩn, chuẩn hoá z','Normal distribution · z-score'],
+  ['prob','Xác suất có điều kiện, đầy đủ, Bayes','Conditional probability · Bayes']]},
+ {id:'cau-2',n:'Câu 2',s:'2',t:'Chuẩn bị dữ liệu',en:'Data preparation',c:'#3fe6ff',k:[
+  ['iqr','Ngoại lai: tứ phân vị, IQR, biểu đồ hộp','Outliers · quartiles · IQR · boxplot'],
+  ['ks','Ngoại lai theo trung bình ± k·s','Outliers by mean ± k·std'],
+  ['scale','Chuẩn hoá min-max, z-score','Feature scaling · normalization'],
+  ['clean','Làm sạch, dữ liệu thiếu, nội suy','Data cleaning · missing values'],
+  ['pca-idea','PCA: ý tưởng và các bước','PCA idea and steps'],
+  ['pca-calc','PCA tính tay 2D → 1D','PCA by hand']]},
+ {id:'cau-3',n:'Câu 3',s:'3',t:'Trực quan hoá',en:'Visualization',c:'#ffa94d',k:[
+  ['line','Line plot: marker, nét, nhãn, lưới','Line plot'],
+  ['hist','Histogram: bins, edgecolor','Histogram'],
+  ['scatter','Scatter, bar chart','Scatter · bar chart'],
+  ['seaborn','Seaborn: histplot, kde, pairplot','Seaborn']]},
+ {id:'cau-4',n:'Câu 4',s:'4',t:'Học máy',en:'ML evaluation · text features',c:'#b794ff',k:[
+  ['metric-th','Mục tiêu đánh giá, định nghĩa độ đo','Evaluation goal · metric definitions'],
+  ['cm-2','Ma trận nhầm lẫn hai lớp','Binary confusion matrix'],
+  ['cm-3','Ma trận nhầm lẫn ba lớp, TP FP FN TN','Multi-class confusion matrix'],
+  ['reg','MSE, MAE cho hồi quy','Regression metrics'],
+  ['bow','Bag-of-words, bag-of-bigrams','Bag-of-words · n-grams'],
+  ['tfidf','TF-IDF','Term frequency · inverse document frequency'],
+  ['ml-th','Có giám sát, không giám sát, overfitting','Supervised · unsupervised · overfitting']]},
+ {id:'cau-5',n:'Câu 5',s:'5',t:'Hệ khuyến nghị',en:'Recommender systems',c:'#ff7a8a',k:[
+  ['cf-idea','Ý tưởng lọc cộng tác, utility matrix','Collaborative filtering idea'],
+  ['cos','Độ tương đồng cosine','Cosine similarity'],
+  ['pearson','Pearson, cosine trừ trung bình','Pearson · centered cosine'],
+  ['predict','Dự đoán điểm từ top-k láng giềng','Rating prediction'],
+  ['item','Lọc cộng tác item-item','Item-item CF'],
+  ['content','Dựa trên nội dung, lai','Content-based · hybrid']]},
+ {id:'chuong-5',n:'Chương 5',s:'SQL',t:'SQL · NoSQL',en:'Databases',c:'#8fa3ff',k:[
+  ['sql','Truy vấn SQL cơ bản','SQL queries'],
+  ['nosql','NoSQL, MongoDB','NoSQL concepts']]}
+];
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const L={};let plan=[];
+const lv=id=>Math.max(0,Math.min(3,Math.round(+L[id]||0)));
+$('tot').textContent=S.reduce((a,s)=>a+s.k.length*3,0);
+
+$('groups').innerHTML=S.map(s=>`<section class="g" id="${s.id}" style="--n:${s.c}"><h2>${s.n} · ${s.t}</h2><p class="en">${s.en}</p><ul>${s.k.map(([id,vi,en])=>`<li><div>${vi}<small>${en}</small></div><i class="w" data-id="${id}"><b></b><b></b><b></b></i></li>`).join('')}</ul></section>`).join('');
+
+const svg=$('city');
+const rnd=seed=>()=>(seed=seed*16807%2147483647)/2147483647;
+function draw(){
+  const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+  const narrow=W<600,n=S.length,maxF=Math.max(...S.map(s=>s.k.length))+1;
+  const street=H*.15,base=H-street,signH=narrow?22:28;
+  const bw=Math.min(150,W/(n+1.4)),gap=(W-bw*n)/(n+1);
+  const top=narrow?H*.42:H*.3,fh=Math.min(34,(base-top-signH-14)/(maxF+.6));
+  let d=`<defs><filter id="gl" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="wm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd690"/><stop offset="1" stop-color="#ff9a3c"/></linearGradient><linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17123a"/><stop offset="1" stop-color="#06051a"/></linearGradient><radialGradient id="hz"><stop offset="0" stop-color="#ff5fb4" stop-opacity=".22"/><stop offset="1" stop-color="#ff5fb4" stop-opacity="0"/></radialGradient>${S.map((s,i)=>`<linearGradient id="r${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${s.c}" stop-opacity=".32"/><stop offset="1" stop-color="${s.c}" stop-opacity="0"/></linearGradient>`).join('')}</defs>`;
+  d+=`<circle cx="${W*.8}" cy="${base*.55}" r="${Math.max(W,H)*.35}" fill="url(#hz)"/>`;
+  const r=rnd(11);let x=-10;
+  while(x<W){const w=24+r()*60,h=base*(.28+r()*.3);d+=`<rect x="${x}" y="${base-h}" width="${w}" height="${h}" fill="#2a2060"/>`;x+=w+3}
+  x=-30;const r2=rnd(29);
+  while(x<W){const w=30+r2()*70,h=base*(.16+r2()*.24);d+=`<rect x="${x}" y="${base-h}" width="${w}" height="${h}" fill="#1b1745"/>`;
+    for(let k=0;k<4;k++)if(r2()<.55)d+=`<rect x="${x+6+r2()*(w-14)}" y="${base-h+8+r2()*(h-20)}" width="4" height="6" fill="#ffb75e" opacity="${.25+r2()*.4}"/>`;x+=w+4}
+  d+=`<rect x="0" y="${base}" width="${W}" height="${street}" fill="url(#st)"/>`;
+  S.forEach((s,i)=>{
+    const bx=gap+i*(bw+gap),fl=s.k.length+1,bh=fl*fh+fh*.6,by=base-bh,pad=Math.max(5,bw*.1),gw=Math.max(3,bw*.06),ww=(bw-pad*2-gw*2)/3;
+    let b=`<a href="#${s.id}" aria-label="${s.n} ${s.t}"><rect class="body" x="${bx}" y="${by}" width="${bw}" height="${bh}" fill="#121234"/><rect x="${bx}" y="${by}" width="3" height="${bh}" fill="#353a80"/><rect x="${bx+bw-6}" y="${by}" width="6" height="${bh}" fill="#0b0b24"/>`;
+    s.k.forEach(([id],j)=>{const v=lv(id),wy=by+fh*.6+j*fh+fh*.2;for(let c=0;c<3;c++)b+=`<rect x="${bx+pad+c*(ww+gw)}" y="${wy}" width="${ww}" height="${fh*.58}" rx="1.5" fill="${c<v?'url(#wm)':'#1f2254'}"/>`});
+    b+=`<rect x="${bx+bw/2-bw*.12}" y="${base-fh*.78}" width="${bw*.24}" height="${fh*.78}" fill="#2a2252"/>`;
+    const sw=Math.min(bw*.84,narrow?bw*.9:120),sx=bx+(bw-sw)/2,sy=by-signH-8;
+    b+=`<rect x="${sx}" y="${sy}" width="${sw}" height="${signH}" rx="5" fill="#0c0a24" stroke="${s.c}" stroke-width="1.6" filter="url(#gl)"/><text x="${bx+bw/2}" y="${sy+signH/2+5}" text-anchor="middle" font-family="Be Vietnam Pro,system-ui,sans-serif" font-weight="700" font-size="${narrow?13:15}" fill="${s.c}" filter="url(#gl)">${narrow?s.s:s.n}</text>`;
+    b+=`<rect x="${bx}" y="${base}" width="${bw}" height="${street}" fill="url(#r${i})"/></a>`;
+    d+=b});
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=d;
+}
+const ro=new ResizeObserver(draw);ro.observe(svg);
+
+function paint(){
+  let lit=0;
+  document.querySelectorAll('.w').forEach(w=>{const v=lv(w.dataset.id);lit+=v;w.dataset.v=v;w.title=['chưa học','đã hiểu','làm được bài','sẵn sàng thi'][v]});
+  $('lit').textContent=lit;draw();
+}
+
+const EX=new Date(2026,11,27,13,30);
+function tick(){
+  const ms=EX-new Date();
+  if(ms<=0){$('cd').textContent='Đang thi';return}
+  const m=Math.floor(ms/60000),dd=Math.floor(m/1440),h=Math.floor(m%1440/60),mi=m%60;
+  $('cd').textContent=(dd?dd+' ngày ':'')+h+' giờ '+String(mi).padStart(2,'0')+' phút';
+  renderPlan();
+}
+
+function renderPlan(){
+  if(!plan.length)return;
+  const now=new Date();let nextSet=false;
+  $('plan').innerHTML=plan.map(day=>`<div class="day"><h3>${esc(day.label)}</h3><ol>${(day.items||[]).map(it=>{
+    const a=new Date(day.date+'T'+it.s),z=new Date((it.ed||day.date)+'T'+it.e);
+    let c=it.done?'done':(now>=a&&now<z?'cur':'');
+    if(!c&&!it.done&&now<a&&!nextSet){c='next';nextSet=true}
+    return `<li class="${c}"><time>${esc(it.s)}–${esc(it.e)}</time><span>${esc(it.t)}</span></li>`}).join('')}</ol></div>`).join('');
+}
+
+const rain=$('rain');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const rr=rnd(5);let h='';
+  for(let i=0;i<110;i++)h+=`<i style="left:${(rr()*100).toFixed(2)}%;height:${(40+rr()*60)|0}px;opacity:${(.18+rr()*.4).toFixed(2)};animation-duration:${(.55+rr()*.6).toFixed(2)}s;animation-delay:-${(rr()*2).toFixed(2)}s"></i>`;
+  rain.innerHTML=h;
+}
+
+paint();tick();setInterval(tick,30000);
+
+let stamp='';
+async function load(){
+  try{
+    const r=await fetch('progress.json?t='+Date.now(),{cache:'no-store'});
+    if(!r.ok)throw 0;
+    const v=await r.json();
+    if(v.updated===stamp)return;
+    stamp=v.updated;
+    for(const k in L)delete L[k];Object.assign(L,v.levels||{});
+    plan=Array.isArray(v.plan)?v.plan:[];
+    const n=v.now||{};
+    $('block').textContent=n.block||'';$('next').textContent=n.next?'· '+n.next:'';
+    $('now').hidden=!n.block;
+    $('upd').textContent=v.updated?'Cập nhật '+v.updated:'';
+    paint();renderPlan();
+  }catch(e){if(!stamp)$('upd').textContent='Chưa tải được tiến độ.'}
+}
+load();setInterval(()=>{if(!document.hidden)load()},90000);
+addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+}
+</script>
+</body>
+</html>
