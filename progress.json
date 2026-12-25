@@ -1,8 +1,8 @@
 {
-    "updated":  "20:57 · 24/12",
+    "updated":  "12:13 · 25/12",
     "now":  {
-                "block":  "Nghỉ tối nay, bắt đầu 08:30 thứ Sáu",
-                "next":  "Câu 1 · Khoảng tin cậy"
+                "block":  "Câu 1 · Khoảng tin cậy, cỡ mẫu",
+                "next":  "Câu 1 · Kiểm định"
             },
     "levels":  {
 
@@ -13,34 +13,34 @@
                      "label":  "Thứ Sáu 25/12",
                      "items":  [
                                    {
-                                       "t":  "Câu 1 · Khoảng tin cậy, cỡ mẫu",
-                                       "e":  "10:00",
-                                       "s":  "08:30"
+                                       "s":  "12:20",
+                                       "e":  "13:30",
+                                       "t":  "Câu 1 · Khoảng tin cậy, cỡ mẫu"
                                    },
                                    {
-                                       "t":  "Câu 1 · Kiểm định một mẫu, hai mẫu",
-                                       "e":  "12:00",
-                                       "s":  "10:15"
+                                       "s":  "13:40",
+                                       "e":  "15:10",
+                                       "t":  "Câu 1 · Kiểm định một mẫu, hai mẫu"
                                    },
                                    {
-                                       "t":  "Câu 1 · Chuẩn hoá z, xác suất, Bayes",
-                                       "e":  "14:45",
-                                       "s":  "14:00"
+                                       "s":  "15:20",
+                                       "e":  "16:00",
+                                       "t":  "Câu 1 · Chuẩn hoá z, xác suất, Bayes"
                                    },
                                    {
-                                       "t":  "Câu 2 · Ngoại lai, chuẩn hoá, làm sạch",
-                                       "e":  "16:45",
-                                       "s":  "15:00"
+                                       "s":  "16:10",
+                                       "e":  "17:40",
+                                       "t":  "Câu 2 · Ngoại lai, chuẩn hoá, làm sạch"
                                    },
                                    {
-                                       "t":  "Câu 2 · PCA",
-                                       "e":  "18:15",
-                                       "s":  "17:00"
+                                       "s":  "17:50",
+                                       "e":  "18:50",
+                                       "t":  "Câu 2 · PCA"
                                    },
                                    {
-                                       "t":  "Câu 4 · Độ đo, ma trận nhầm lẫn, văn bản",
+                                       "s":  "20:00",
                                        "e":  "22:00",
-                                       "s":  "20:00"
+                                       "t":  "Câu 4 · Độ đo, ma trận nhầm lẫn, văn bản"
                                    }
                                ]
                  },
