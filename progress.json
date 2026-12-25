@@ -1,11 +1,11 @@
 {
-    "updated":  "13:12 · 25/12",
+    "updated":  "13:37 · 25/12",
     "now":  {
                 "block":  "Câu 1 · Khoảng tin cậy, cỡ mẫu",
                 "next":  "Câu 1 · Kiểm định"
             },
     "levels":  {
-                   "ci-mean":  2
+                   "ci-mean":  3
                },
     "plan":  [
                  {
