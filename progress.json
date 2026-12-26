@@ -1,8 +1,8 @@
 {
-    "updated":  "02:39 · 27/12",
+    "updated":  "02:41 · 27/12",
     "now":  {
-                "block":  "Câu 3 · Matplotlib",
-                "next":  "Ngủ · 08:00 thi thử"
+                "block":  "Ngủ · 08:00 lướt đề",
+                "next":  "Lý thuyết câu a, Anh và Việt"
             },
     "levels":  {
                    "ci-mean":  3,
@@ -29,9 +29,9 @@
                    "bow":  3,
                    "tfidf":  3,
                    "seaborn":  1,
-                   "scatter":  2,
-                   "hist":  2,
-                   "line":  3
+                   "line":  3,
+                   "hist":  3,
+                   "scatter":  3
                },
     "plan":  [
                  {
@@ -95,9 +95,10 @@
                                    },
                                    {
                                        "s":  "02:02",
-                                       "e":  "02:42",
+                                       "e":  "02:41",
                                        "ed":  "2026-12-27",
-                                       "t":  "Câu 3 · Matplotlib, Seaborn"
+                                       "t":  "Câu 3 · Matplotlib, Seaborn",
+                                       "done":  true
                                    }
                                ]
                  },
