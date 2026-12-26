@@ -1,8 +1,8 @@
 {
-    "updated":  "00:51 · 27/12",
+    "updated":  "00:59 · 27/12",
     "now":  {
-                "block":  "Câu 4 · Ma trận nhầm lẫn",
-                "next":  "Câu 4 · MSE/MAE"
+                "block":  "Câu 4 · MSE, MAE",
+                "next":  "Câu 4 · Văn bản"
             },
     "levels":  {
                    "ci-mean":  3,
