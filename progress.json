@@ -1,5 +1,5 @@
 {
-    "updated":  "22:50 · 26/12",
+    "updated":  "23:20 · 26/12",
     "now":  {
                 "block":  "Câu 5 · Lọc cộng tác",
                 "next":  "Câu 4 · Độ đo, ma trận nhầm lẫn"
@@ -16,12 +16,12 @@
                    "clean":  3,
                    "pca-idea":  3,
                    "pca-calc":  3,
-                   "pearson":  2,
                    "cf-idea":  1,
                    "content":  1,
-                   "cos":  2,
-                   "predict":  2,
-                   "item":  1
+                   "item":  1,
+                   "cos":  3,
+                   "pearson":  3,
+                   "predict":  3
                },
     "plan":  [
                  {
