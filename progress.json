@@ -1,8 +1,8 @@
 {
-    "updated":  "23:29 · 26/12",
+    "updated":  "23:35 · 26/12",
     "now":  {
-                "block":  "Câu 4 · Độ đo, ma trận nhầm lẫn",
-                "next":  "Câu 4 · MSE/MAE, văn bản"
+                "block":  "Nghỉ, 23:55 học tiếp Câu 4",
+                "next":  "Câu 4 · Ma trận nhầm lẫn"
             },
     "levels":  {
                    "ci-mean":  3,
@@ -77,14 +77,14 @@
                                        "done":  true
                                    },
                                    {
-                                       "s":  "23:35",
-                                       "e":  "00:45",
+                                       "s":  "23:55",
+                                       "e":  "01:00",
                                        "t":  "Câu 4 · Độ đo, ma trận nhầm lẫn, văn bản",
                                        "ed":  "2026-12-27"
                                    },
                                    {
-                                       "s":  "00:50",
-                                       "e":  "01:30",
+                                       "s":  "01:05",
+                                       "e":  "01:45",
                                        "ed":  "2026-12-27",
                                        "t":  "Câu 3 · Matplotlib, Seaborn"
                                    }
