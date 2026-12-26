@@ -1,14 +1,14 @@
 {
-    "updated":  "15:37 · 26/12",
+    "updated":  "15:42 · 26/12",
     "now":  {
-                "block":  "Câu 1 · Kiểm định một mẫu, hai mẫu",
-                "next":  "Câu 2 · Ngoại lai"
+                "block":  "Câu 2 · Ngoại lai, chuẩn hoá, làm sạch",
+                "next":  "Câu 2 · PCA"
             },
     "levels":  {
                    "ci-mean":  3,
                    "ci-prop":  3,
-                   "test-1":  2,
-                   "test-2":  2
+                   "test-1":  3,
+                   "test-2":  3
                },
     "plan":  [
                  {
@@ -36,7 +36,8 @@
                                    {
                                        "s":  "15:00",
                                        "e":  "16:10",
-                                       "t":  "Câu 1 · Kiểm định một mẫu, hai mẫu"
+                                       "t":  "Câu 1 · Kiểm định một mẫu, hai mẫu",
+                                       "done":  true
                                    },
                                    {
                                        "s":  "16:20",
