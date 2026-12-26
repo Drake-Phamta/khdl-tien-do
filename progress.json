@@ -1,8 +1,8 @@
 {
-    "updated":  "23:20 · 26/12",
+    "updated":  "23:29 · 26/12",
     "now":  {
-                "block":  "Câu 5 · Lọc cộng tác",
-                "next":  "Câu 4 · Độ đo, ma trận nhầm lẫn"
+                "block":  "Câu 4 · Độ đo, ma trận nhầm lẫn",
+                "next":  "Câu 4 · MSE/MAE, văn bản"
             },
     "levels":  {
                    "ci-mean":  3,
@@ -16,12 +16,12 @@
                    "clean":  3,
                    "pca-idea":  3,
                    "pca-calc":  3,
-                   "cf-idea":  1,
-                   "content":  1,
-                   "item":  1,
                    "cos":  3,
                    "pearson":  3,
-                   "predict":  3
+                   "predict":  3,
+                   "cf-idea":  2,
+                   "item":  2,
+                   "content":  2
                },
     "plan":  [
                  {
@@ -72,18 +72,19 @@
                                    },
                                    {
                                        "s":  "22:00",
-                                       "e":  "23:15",
-                                       "t":  "Câu 5 · Lọc cộng tác"
+                                       "e":  "23:35",
+                                       "t":  "Câu 5 · Lọc cộng tác",
+                                       "done":  true
                                    },
                                    {
-                                       "s":  "23:25",
-                                       "e":  "00:35",
+                                       "s":  "23:35",
+                                       "e":  "00:45",
                                        "t":  "Câu 4 · Độ đo, ma trận nhầm lẫn, văn bản",
                                        "ed":  "2026-12-27"
                                    },
                                    {
-                                       "s":  "00:40",
-                                       "e":  "01:20",
+                                       "s":  "00:50",
+                                       "e":  "01:30",
                                        "ed":  "2026-12-27",
                                        "t":  "Câu 3 · Matplotlib, Seaborn"
                                    }
