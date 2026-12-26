@@ -1,15 +1,16 @@
 {
-    "updated":  "16:13 · 26/12",
+    "updated":  "16:24 · 26/12",
     "now":  {
-                "block":  "Câu 1 · Phân phối chuẩn, xác suất, Bayes",
-                "next":  "Câu 2 · Ngoại lai"
+                "block":  "Câu 2 · Ngoại lai, chuẩn hoá, làm sạch",
+                "next":  "Câu 2 · PCA"
             },
     "levels":  {
                    "ci-mean":  3,
                    "ci-prop":  3,
                    "test-1":  3,
                    "test-2":  3,
-                   "normal":  3
+                   "normal":  3,
+                   "prob":  1
                },
     "plan":  [
                  {
