@@ -1,8 +1,8 @@
 {
-    "updated":  "01:15 · 27/12",
+    "updated":  "01:57 · 27/12",
     "now":  {
-                "block":  "Câu 4 · Văn bản",
-                "next":  "Câu 3 · Matplotlib"
+                "block":  "Câu 3 · Matplotlib",
+                "next":  "Ngủ · 08:00 thi thử"
             },
     "levels":  {
                    "ci-mean":  3,
@@ -25,7 +25,9 @@
                    "metric-th":  3,
                    "cm-2":  3,
                    "cm-3":  3,
-                   "reg":  3
+                   "reg":  3,
+                   "bow":  3,
+                   "tfidf":  3
                },
     "plan":  [
                  {
@@ -82,13 +84,14 @@
                                    },
                                    {
                                        "s":  "23:55",
-                                       "e":  "01:00",
+                                       "e":  "01:57",
                                        "t":  "Câu 4 · Độ đo, ma trận nhầm lẫn, văn bản",
-                                       "ed":  "2026-12-27"
+                                       "ed":  "2026-12-27",
+                                       "done":  true
                                    },
                                    {
-                                       "s":  "01:05",
-                                       "e":  "01:45",
+                                       "s":  "02:02",
+                                       "e":  "02:42",
                                        "ed":  "2026-12-27",
                                        "t":  "Câu 3 · Matplotlib, Seaborn"
                                    }
