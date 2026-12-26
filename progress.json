@@ -1,5 +1,5 @@
 {
-    "updated":  "02:02 · 27/12",
+    "updated":  "02:39 · 27/12",
     "now":  {
                 "block":  "Câu 3 · Matplotlib",
                 "next":  "Ngủ · 08:00 thi thử"
@@ -27,7 +27,11 @@
                    "cm-3":  3,
                    "reg":  3,
                    "bow":  3,
-                   "tfidf":  3
+                   "tfidf":  3,
+                   "seaborn":  1,
+                   "scatter":  2,
+                   "hist":  2,
+                   "line":  3
                },
     "plan":  [
                  {
