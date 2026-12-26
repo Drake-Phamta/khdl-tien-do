@@ -1,8 +1,8 @@
 {
-    "updated":  "15:22 · 25/12",
+    "updated":  "14:28 · 26/12",
     "now":  {
-                "block":  "Đang nghỉ",
-                "next":  "Câu 1 · Khoảng tin cậy cho tỷ lệ"
+                "block":  "Câu 1 · Khoảng tin cậy cho tỷ lệ, cỡ mẫu",
+                "next":  "Câu 1 · Kiểm định"
             },
     "levels":  {
                    "ci-mean":  3
@@ -17,31 +17,6 @@
                                        "e":  "13:40",
                                        "t":  "Câu 1 · Khoảng tin cậy cho trung bình",
                                        "done":  true
-                                   },
-                                   {
-                                       "s":  "16:00",
-                                       "e":  "16:25",
-                                       "t":  "Câu 1 · Khoảng tin cậy cho tỷ lệ, cỡ mẫu"
-                                   },
-                                   {
-                                       "s":  "16:30",
-                                       "e":  "18:00",
-                                       "t":  "Câu 1 · Kiểm định một mẫu, hai mẫu"
-                                   },
-                                   {
-                                       "s":  "18:10",
-                                       "e":  "18:45",
-                                       "t":  "Câu 1 · Chuẩn hoá z, xác suất, Bayes"
-                                   },
-                                   {
-                                       "s":  "19:30",
-                                       "e":  "21:00",
-                                       "t":  "Câu 2 · Ngoại lai, chuẩn hoá, làm sạch"
-                                   },
-                                   {
-                                       "s":  "21:10",
-                                       "e":  "22:10",
-                                       "t":  "Câu 2 · PCA"
                                    }
                                ]
                  },
@@ -50,34 +25,39 @@
                      "label":  "Thứ Bảy 26/12",
                      "items":  [
                                    {
-                                       "s":  "08:30",
-                                       "e":  "10:30",
-                                       "t":  "Câu 5 · Lọc cộng tác"
-                                   },
-                                   {
-                                       "s":  "10:40",
-                                       "e":  "11:40",
-                                       "t":  "Câu 3 · Matplotlib, Seaborn"
-                                   },
-                                   {
-                                       "s":  "13:00",
+                                       "s":  "14:30",
                                        "e":  "15:00",
-                                       "t":  "Câu 4 · Độ đo, ma trận nhầm lẫn, văn bản"
+                                       "t":  "Câu 1 · Khoảng tin cậy cho tỷ lệ, cỡ mẫu"
                                    },
                                    {
-                                       "s":  "15:10",
+                                       "s":  "15:00",
                                        "e":  "16:10",
-                                       "t":  "Lý thuyết tiếng Anh"
+                                       "t":  "Câu 1 · Kiểm định một mẫu, hai mẫu"
                                    },
                                    {
                                        "s":  "16:20",
-                                       "e":  "17:50",
-                                       "t":  "Thi thử đề 2026–2027 số 1"
+                                       "e":  "17:30",
+                                       "t":  "Câu 2 · Ngoại lai, chuẩn hoá, làm sạch"
                                    },
                                    {
-                                       "s":  "20:00",
-                                       "e":  "21:30",
-                                       "t":  "Thi thử đề số 2, chữa lỗi"
+                                       "s":  "17:30",
+                                       "e":  "18:20",
+                                       "t":  "Câu 2 · PCA"
+                                   },
+                                   {
+                                       "s":  "19:00",
+                                       "e":  "20:30",
+                                       "t":  "Câu 5 · Lọc cộng tác"
+                                   },
+                                   {
+                                       "s":  "20:40",
+                                       "e":  "22:10",
+                                       "t":  "Câu 4 · Độ đo, ma trận nhầm lẫn, văn bản"
+                                   },
+                                   {
+                                       "s":  "22:20",
+                                       "e":  "23:10",
+                                       "t":  "Câu 3 · Matplotlib, Seaborn"
                                    }
                                ]
                  },
@@ -87,8 +67,18 @@
                      "items":  [
                                    {
                                        "s":  "08:00",
-                                       "e":  "10:00",
-                                       "t":  "Lướt bảng công thức"
+                                       "e":  "09:30",
+                                       "t":  "Thi thử đề 2025–2026"
+                                   },
+                                   {
+                                       "s":  "09:40",
+                                       "e":  "10:30",
+                                       "t":  "Chữa lỗi · Xác suất, Bayes"
+                                   },
+                                   {
+                                       "s":  "10:40",
+                                       "e":  "11:30",
+                                       "t":  "Lý thuyết tiếng Anh, lướt công thức"
                                    },
                                    {
                                        "s":  "13:30",
