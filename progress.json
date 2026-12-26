@@ -1,7 +1,7 @@
 {
-    "updated":  "19:26 · 26/12",
+    "updated":  "19:37 · 26/12",
     "now":  {
-                "block":  "Câu 2 · PCA",
+                "block":  "Ăn tối, 20:15 học Câu 5",
                 "next":  "Câu 5 · Lọc cộng tác"
             },
     "levels":  {
@@ -14,8 +14,8 @@
                    "ks":  3,
                    "scale":  3,
                    "clean":  3,
-                   "pca-idea":  2,
-                   "pca-calc":  2
+                   "pca-idea":  3,
+                   "pca-calc":  3
                },
     "plan":  [
                  {
@@ -60,17 +60,18 @@
                                    },
                                    {
                                        "s":  "18:15",
-                                       "e":  "19:05",
-                                       "t":  "Câu 2 · PCA"
+                                       "e":  "19:40",
+                                       "t":  "Câu 2 · PCA",
+                                       "done":  true
                                    },
                                    {
-                                       "s":  "19:45",
-                                       "e":  "21:15",
+                                       "s":  "20:15",
+                                       "e":  "21:45",
                                        "t":  "Câu 5 · Lọc cộng tác"
                                    },
                                    {
-                                       "s":  "21:25",
-                                       "e":  "22:55",
+                                       "s":  "21:55",
+                                       "e":  "23:25",
                                        "t":  "Câu 4 · Độ đo, ma trận nhầm lẫn, văn bản"
                                    }
                                ]
