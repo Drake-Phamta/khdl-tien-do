@@ -1,5 +1,5 @@
 {
-    "updated":  "00:59 · 27/12",
+    "updated":  "01:10 · 27/12",
     "now":  {
                 "block":  "Câu 4 · MSE, MAE",
                 "next":  "Câu 4 · Văn bản"
@@ -24,7 +24,8 @@
                    "content":  2,
                    "metric-th":  3,
                    "cm-2":  3,
-                   "cm-3":  3
+                   "cm-3":  3,
+                   "reg":  3
                },
     "plan":  [
                  {
