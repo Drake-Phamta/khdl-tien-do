@@ -1,5 +1,5 @@
 {
-    "updated":  "00:00 · 27/12",
+    "updated":  "00:23 · 27/12",
     "now":  {
                 "block":  "Câu 4 · Ma trận nhầm lẫn",
                 "next":  "Câu 4 · MSE/MAE, văn bản"
@@ -21,7 +21,10 @@
                    "predict":  3,
                    "cf-idea":  2,
                    "item":  2,
-                   "content":  2
+                   "content":  2,
+                   "cm-3":  1,
+                   "metric-th":  2,
+                   "cm-2":  2
                },
     "plan":  [
                  {
