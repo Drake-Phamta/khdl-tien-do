@@ -1,8 +1,8 @@
 {
-    "updated":  "18:00 · 26/12",
+    "updated":  "18:34 · 26/12",
     "now":  {
-                "block":  "Câu 2 · Ngoại lai, chuẩn hoá, làm sạch",
-                "next":  "Câu 2 · PCA"
+                "block":  "Câu 2 · PCA",
+                "next":  "Câu 5 · Lọc cộng tác"
             },
     "levels":  {
                    "ci-mean":  3,
@@ -40,34 +40,36 @@
                                    },
                                    {
                                        "s":  "15:00",
-                                       "e":  "16:10",
+                                       "e":  "15:45",
                                        "t":  "Câu 1 · Kiểm định một mẫu, hai mẫu",
                                        "done":  true
                                    },
                                    {
-                                       "s":  "16:20",
-                                       "e":  "17:30",
-                                       "t":  "Câu 2 · Ngoại lai, chuẩn hoá, làm sạch"
+                                       "s":  "15:45",
+                                       "e":  "16:20",
+                                       "t":  "Câu 1 · Phân phối chuẩn, xác suất",
+                                       "done":  true
                                    },
                                    {
-                                       "s":  "17:30",
-                                       "e":  "18:20",
+                                       "s":  "16:20",
+                                       "e":  "18:15",
+                                       "t":  "Câu 2 · Ngoại lai, chuẩn hoá, làm sạch",
+                                       "done":  true
+                                   },
+                                   {
+                                       "s":  "18:15",
+                                       "e":  "19:05",
                                        "t":  "Câu 2 · PCA"
                                    },
                                    {
-                                       "s":  "19:00",
-                                       "e":  "20:30",
+                                       "s":  "19:45",
+                                       "e":  "21:15",
                                        "t":  "Câu 5 · Lọc cộng tác"
                                    },
                                    {
-                                       "s":  "20:40",
-                                       "e":  "22:10",
+                                       "s":  "21:25",
+                                       "e":  "22:55",
                                        "t":  "Câu 4 · Độ đo, ma trận nhầm lẫn, văn bản"
-                                   },
-                                   {
-                                       "s":  "22:20",
-                                       "e":  "23:10",
-                                       "t":  "Câu 3 · Matplotlib, Seaborn"
                                    }
                                ]
                  },
@@ -76,17 +78,22 @@
                      "label":  "Chủ nhật 27/12",
                      "items":  [
                                    {
-                                       "s":  "08:00",
-                                       "e":  "09:30",
+                                       "s":  "07:30",
+                                       "e":  "08:20",
+                                       "t":  "Câu 3 · Matplotlib, Seaborn"
+                                   },
+                                   {
+                                       "s":  "08:30",
+                                       "e":  "10:00",
                                        "t":  "Thi thử đề 2025–2026"
                                    },
                                    {
-                                       "s":  "09:40",
-                                       "e":  "10:30",
-                                       "t":  "Chữa lỗi · Xác suất, Bayes"
+                                       "s":  "10:10",
+                                       "e":  "10:50",
+                                       "t":  "Chữa lỗi"
                                    },
                                    {
-                                       "s":  "10:40",
+                                       "s":  "10:50",
                                        "e":  "11:30",
                                        "t":  "Lý thuyết tiếng Anh, lướt công thức"
                                    },
