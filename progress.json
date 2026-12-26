@@ -1,12 +1,12 @@
 {
-    "updated":  "14:57 · 26/12",
+    "updated":  "15:00 · 26/12",
     "now":  {
                 "block":  "Câu 1 · Kiểm định một mẫu, hai mẫu",
                 "next":  "Câu 2 · Ngoại lai"
             },
     "levels":  {
                    "ci-mean":  3,
-                   "ci-prop":  2
+                   "ci-prop":  3
                },
     "plan":  [
                  {
