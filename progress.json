@@ -1,11 +1,12 @@
 {
-    "updated":  "14:28 · 26/12",
+    "updated":  "14:57 · 26/12",
     "now":  {
-                "block":  "Câu 1 · Khoảng tin cậy cho tỷ lệ, cỡ mẫu",
-                "next":  "Câu 1 · Kiểm định"
+                "block":  "Câu 1 · Kiểm định một mẫu, hai mẫu",
+                "next":  "Câu 2 · Ngoại lai"
             },
     "levels":  {
-                   "ci-mean":  3
+                   "ci-mean":  3,
+                   "ci-prop":  2
                },
     "plan":  [
                  {
@@ -27,7 +28,8 @@
                                    {
                                        "s":  "14:30",
                                        "e":  "15:00",
-                                       "t":  "Câu 1 · Khoảng tin cậy cho tỷ lệ, cỡ mẫu"
+                                       "t":  "Câu 1 · Khoảng tin cậy cho tỷ lệ, cỡ mẫu",
+                                       "done":  true
                                    },
                                    {
                                        "s":  "15:00",
