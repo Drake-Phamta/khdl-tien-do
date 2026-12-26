@@ -1,5 +1,5 @@
 {
-    "updated":  "02:41 · 27/12",
+    "updated":  "02:49 · 27/12",
     "now":  {
                 "block":  "Ngủ · 08:00 lướt đề",
                 "next":  "Lý thuyết câu a, Anh và Việt"
@@ -28,10 +28,10 @@
                    "reg":  3,
                    "bow":  3,
                    "tfidf":  3,
-                   "seaborn":  1,
                    "line":  3,
                    "hist":  3,
-                   "scatter":  3
+                   "scatter":  3,
+                   "seaborn":  3
                },
     "plan":  [
                  {
